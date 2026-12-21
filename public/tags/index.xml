@@ -2,953 +2,1088 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on King&#39;s Blog</title>
-    <link>https://www.kingtam.tk/tags/</link>
+    <link>https://blog.kingsir.eu.org/tags/</link>
     <description>Recent content in Tags on King&#39;s Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 19 Mar 2025 01:19:15 +0800</lastBuildDate><atom:link href="https://www.kingtam.tk/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 12 Oct 2025 12:45:32 +0800</lastBuildDate><atom:link href="https://blog.kingsir.eu.org/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>console</title>
-      <link>https://www.kingtam.tk/tags/console/</link>
-      <pubDate>Wed, 19 Mar 2025 01:19:15 +0800</pubDate>
+      <title>Docker</title>
+      <link>https://blog.kingsir.eu.org/tags/docker/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/console/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/docker/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>lxc</title>
-      <link>https://www.kingtam.tk/tags/lxc/</link>
-      <pubDate>Wed, 19 Mar 2025 01:19:15 +0800</pubDate>
+      <title>Fcitx5</title>
+      <link>https://blog.kingsir.eu.org/tags/fcitx5/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/lxc/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/fcitx5/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>PVE</title>
-      <link>https://www.kingtam.tk/tags/pve/</link>
-      <pubDate>Wed, 19 Mar 2025 01:19:15 +0800</pubDate>
+      <title>Google</title>
+      <link>https://blog.kingsir.eu.org/tags/google/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/pve/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/google/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>VM</title>
-      <link>https://www.kingtam.tk/tags/vm/</link>
-      <pubDate>Wed, 19 Mar 2025 01:19:15 +0800</pubDate>
+      <title>Manjaro</title>
+      <link>https://blog.kingsir.eu.org/tags/manjaro/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/vm/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/manjaro/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>smartmontools</title>
-      <link>https://www.kingtam.tk/tags/smartmontools/</link>
-      <pubDate>Tue, 25 Feb 2025 13:00:23 +0800</pubDate>
+      <title>Passwordless</title>
+      <link>https://blog.kingsir.eu.org/tags/passwordless/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/smartmontools/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/passwordless/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>ssmtp</title>
-      <link>https://www.kingtam.tk/tags/ssmtp/</link>
-      <pubDate>Tue, 25 Feb 2025 13:00:23 +0800</pubDate>
+      <title>Tmux</title>
+      <link>https://blog.kingsir.eu.org/tags/tmux/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ssmtp/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/tmux/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>tmux</title>
-      <link>https://www.kingtam.tk/tags/tmux/</link>
-      <pubDate>Fri, 21 Feb 2025 22:51:12 +0800</pubDate>
+      <title>Vim</title>
+      <link>https://blog.kingsir.eu.org/tags/vim/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/tmux/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/vim/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>pct</title>
-      <link>https://www.kingtam.tk/tags/pct/</link>
-      <pubDate>Wed, 12 Feb 2025 12:57:07 +0800</pubDate>
+      <title>BCDBOOT</title>
+      <link>https://blog.kingsir.eu.org/tags/bcdboot/</link>
+      <pubDate>Tue, 16 Sep 2025 16:32:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/pct/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/bcdboot/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>adb</title>
-      <link>https://www.kingtam.tk/tags/adb/</link>
-      <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
+      <title>DISM</title>
+      <link>https://blog.kingsir.eu.org/tags/dism/</link>
+      <pubDate>Tue, 16 Sep 2025 16:32:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/adb/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/dism/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>choco</title>
-      <link>https://www.kingtam.tk/tags/choco/</link>
-      <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
+      <title>DISM&#43;&#43;</title>
+      <link>https://blog.kingsir.eu.org/tags/dism&#43;&#43;/</link>
+      <pubDate>Tue, 16 Sep 2025 16:32:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/choco/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/dism&#43;&#43;/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>scrcpy</title>
-      <link>https://www.kingtam.tk/tags/scrcpy/</link>
-      <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
+      <title>VHD</title>
+      <link>https://blog.kingsir.eu.org/tags/vhd/</link>
+      <pubDate>Tue, 16 Sep 2025 16:32:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/scrcpy/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/vhd/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>iPXE</title>
-      <link>https://www.kingtam.tk/tags/ipxe/</link>
-      <pubDate>Wed, 29 Jan 2025 10:22:52 +0800</pubDate>
+      <title>VHDX</title>
+      <link>https://blog.kingsir.eu.org/tags/vhdx/</link>
+      <pubDate>Tue, 16 Sep 2025 16:32:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ipxe/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/vhdx/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>iVentoy</title>
-      <link>https://www.kingtam.tk/tags/iventoy/</link>
-      <pubDate>Wed, 29 Jan 2025 10:22:52 +0800</pubDate>
+      <title>Arpl</title>
+      <link>https://blog.kingsir.eu.org/tags/arpl/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/iventoy/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>git</title>
-      <link>https://www.kingtam.tk/tags/git/</link>
-      <pubDate>Mon, 27 Jan 2025 20:21:41 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/git/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>SSH</title>
-      <link>https://www.kingtam.tk/tags/ssh/</link>
-      <pubDate>Mon, 27 Jan 2025 20:21:41 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/ssh/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Cangjie</title>
-      <link>https://www.kingtam.tk/tags/cangjie/</link>
-      <pubDate>Tue, 05 Mar 2024 15:34:12 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/cangjie/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Input</title>
-      <link>https://www.kingtam.tk/tags/input/</link>
-      <pubDate>Tue, 05 Mar 2024 15:34:12 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/input/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Plug-in</title>
-      <link>https://www.kingtam.tk/tags/plug-in/</link>
-      <pubDate>Sun, 03 Dec 2023 16:32:26 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/plug-in/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>vim</title>
-      <link>https://www.kingtam.tk/tags/vim/</link>
-      <pubDate>Sun, 03 Dec 2023 16:32:26 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/vim/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>vim-commentary</title>
-      <link>https://www.kingtam.tk/tags/vim-commentary/</link>
-      <pubDate>Sun, 03 Dec 2023 16:32:26 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/vim-commentary/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>ssh-keygen</title>
-      <link>https://www.kingtam.tk/tags/ssh-keygen/</link>
-      <pubDate>Tue, 25 Jul 2023 16:47:52 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/ssh-keygen/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>terminal</title>
-      <link>https://www.kingtam.tk/tags/terminal/</link>
-      <pubDate>Mon, 24 Jul 2023 14:35:21 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/terminal/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>ttyd</title>
-      <link>https://www.kingtam.tk/tags/ttyd/</link>
-      <pubDate>Mon, 24 Jul 2023 14:35:21 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/ttyd/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>scp</title>
-      <link>https://www.kingtam.tk/tags/scp/</link>
-      <pubDate>Fri, 21 Jul 2023 10:12:20 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/scp/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>sftp</title>
-      <link>https://www.kingtam.tk/tags/sftp/</link>
-      <pubDate>Fri, 21 Jul 2023 10:12:20 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/sftp/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>tar</title>
-      <link>https://www.kingtam.tk/tags/tar/</link>
-      <pubDate>Fri, 21 Jul 2023 10:12:20 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/tar/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>proxy</title>
-      <link>https://www.kingtam.tk/tags/proxy/</link>
-      <pubDate>Wed, 19 Jul 2023 14:50:57 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/proxy/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>socks</title>
-      <link>https://www.kingtam.tk/tags/socks/</link>
-      <pubDate>Wed, 19 Jul 2023 14:50:57 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/socks/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>tunnel</title>
-      <link>https://www.kingtam.tk/tags/tunnel/</link>
-      <pubDate>Wed, 19 Jul 2023 14:50:57 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/tunnel/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Bookworm</title>
-      <link>https://www.kingtam.tk/tags/bookworm/</link>
-      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/bookworm/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Bullseye</title>
-      <link>https://www.kingtam.tk/tags/bullseye/</link>
-      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/bullseye/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Buster</title>
-      <link>https://www.kingtam.tk/tags/buster/</link>
-      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/buster/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Debian</title>
-      <link>https://www.kingtam.tk/tags/debian/</link>
-      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/debian/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>ch_cpuinfo</title>
-      <link>https://www.kingtam.tk/tags/ch_cpuinfo/</link>
-      <pubDate>Thu, 13 Jul 2023 13:14:48 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/ch_cpuinfo/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/arpl/</guid>
       <description></description>
     </item>
     
     <item>
       <title>DSM</title>
-      <link>https://www.kingtam.tk/tags/dsm/</link>
-      <pubDate>Thu, 13 Jul 2023 13:14:48 +0800</pubDate>
+      <link>https://blog.kingsir.eu.org/tags/dsm/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/dsm/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/dsm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Kvm</title>
+      <link>https://blog.kingsir.eu.org/tags/kvm/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/kvm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Recovery</title>
+      <link>https://blog.kingsir.eu.org/tags/recovery/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/recovery/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Redpill</title>
+      <link>https://blog.kingsir.eu.org/tags/redpill/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/redpill/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Rr</title>
+      <link>https://blog.kingsir.eu.org/tags/rr/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/rr/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>RROrg</title>
+      <link>https://blog.kingsir.eu.org/tags/rrorg/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/rrorg/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Synology</title>
-      <link>https://www.kingtam.tk/tags/synology/</link>
+      <link>https://blog.kingsir.eu.org/tags/synology/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/synology/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Console</title>
+      <link>https://blog.kingsir.eu.org/tags/console/</link>
+      <pubDate>Wed, 19 Mar 2025 11:19:15 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/console/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Lxc</title>
+      <link>https://blog.kingsir.eu.org/tags/lxc/</link>
+      <pubDate>Wed, 19 Mar 2025 11:19:15 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/lxc/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>MikroTik</title>
+      <link>https://blog.kingsir.eu.org/tags/mikrotik/</link>
+      <pubDate>Wed, 19 Mar 2025 11:19:15 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/mikrotik/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>PVE</title>
+      <link>https://blog.kingsir.eu.org/tags/pve/</link>
+      <pubDate>Wed, 19 Mar 2025 11:19:15 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/pve/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Ros</title>
+      <link>https://blog.kingsir.eu.org/tags/ros/</link>
+      <pubDate>Wed, 19 Mar 2025 11:19:15 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/ros/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>VM</title>
+      <link>https://blog.kingsir.eu.org/tags/vm/</link>
+      <pubDate>Wed, 19 Mar 2025 11:19:15 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/vm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Smartmontools</title>
+      <link>https://blog.kingsir.eu.org/tags/smartmontools/</link>
+      <pubDate>Tue, 25 Feb 2025 13:00:23 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/smartmontools/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Ssmtp</title>
+      <link>https://blog.kingsir.eu.org/tags/ssmtp/</link>
+      <pubDate>Tue, 25 Feb 2025 13:00:23 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/ssmtp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Pct</title>
+      <link>https://blog.kingsir.eu.org/tags/pct/</link>
+      <pubDate>Wed, 12 Feb 2025 12:57:07 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/pct/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Adb</title>
+      <link>https://blog.kingsir.eu.org/tags/adb/</link>
+      <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/adb/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Choco</title>
+      <link>https://blog.kingsir.eu.org/tags/choco/</link>
+      <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/choco/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scrcpy</title>
+      <link>https://blog.kingsir.eu.org/tags/scrcpy/</link>
+      <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/scrcpy/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>IPXE</title>
+      <link>https://blog.kingsir.eu.org/tags/ipxe/</link>
+      <pubDate>Wed, 29 Jan 2025 10:22:52 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/ipxe/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>IVentoy</title>
+      <link>https://blog.kingsir.eu.org/tags/iventoy/</link>
+      <pubDate>Wed, 29 Jan 2025 10:22:52 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/iventoy/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Git</title>
+      <link>https://blog.kingsir.eu.org/tags/git/</link>
+      <pubDate>Mon, 27 Jan 2025 20:21:41 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/git/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Ssh</title>
+      <link>https://blog.kingsir.eu.org/tags/ssh/</link>
+      <pubDate>Mon, 27 Jan 2025 20:21:41 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/ssh/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Cangjie</title>
+      <link>https://blog.kingsir.eu.org/tags/cangjie/</link>
+      <pubDate>Tue, 05 Mar 2024 15:34:12 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/cangjie/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Input</title>
+      <link>https://blog.kingsir.eu.org/tags/input/</link>
+      <pubDate>Tue, 05 Mar 2024 15:34:12 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/input/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Plug-In</title>
+      <link>https://blog.kingsir.eu.org/tags/plug-in/</link>
+      <pubDate>Sun, 03 Dec 2023 16:32:26 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/plug-in/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Vim-Commentary</title>
+      <link>https://blog.kingsir.eu.org/tags/vim-commentary/</link>
+      <pubDate>Sun, 03 Dec 2023 16:32:26 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/vim-commentary/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Ssh-Keygen</title>
+      <link>https://blog.kingsir.eu.org/tags/ssh-keygen/</link>
+      <pubDate>Tue, 25 Jul 2023 16:47:52 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/ssh-keygen/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Terminal</title>
+      <link>https://blog.kingsir.eu.org/tags/terminal/</link>
+      <pubDate>Mon, 24 Jul 2023 14:35:21 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/terminal/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Ttyd</title>
+      <link>https://blog.kingsir.eu.org/tags/ttyd/</link>
+      <pubDate>Mon, 24 Jul 2023 14:35:21 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/ttyd/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scp</title>
+      <link>https://blog.kingsir.eu.org/tags/scp/</link>
+      <pubDate>Fri, 21 Jul 2023 10:12:20 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/scp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sftp</title>
+      <link>https://blog.kingsir.eu.org/tags/sftp/</link>
+      <pubDate>Fri, 21 Jul 2023 10:12:20 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/sftp/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Tar</title>
+      <link>https://blog.kingsir.eu.org/tags/tar/</link>
+      <pubDate>Fri, 21 Jul 2023 10:12:20 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/tar/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Proxy</title>
+      <link>https://blog.kingsir.eu.org/tags/proxy/</link>
+      <pubDate>Wed, 19 Jul 2023 14:50:57 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/proxy/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Socks</title>
+      <link>https://blog.kingsir.eu.org/tags/socks/</link>
+      <pubDate>Wed, 19 Jul 2023 14:50:57 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/socks/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Tunnel</title>
+      <link>https://blog.kingsir.eu.org/tags/tunnel/</link>
+      <pubDate>Wed, 19 Jul 2023 14:50:57 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/tunnel/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bookworm</title>
+      <link>https://blog.kingsir.eu.org/tags/bookworm/</link>
+      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/bookworm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bullseye</title>
+      <link>https://blog.kingsir.eu.org/tags/bullseye/</link>
+      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/bullseye/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Buster</title>
+      <link>https://blog.kingsir.eu.org/tags/buster/</link>
+      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/buster/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Debian</title>
+      <link>https://blog.kingsir.eu.org/tags/debian/</link>
+      <pubDate>Sat, 15 Jul 2023 19:24:12 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/tags/debian/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Ch_cpuinfo</title>
+      <link>https://blog.kingsir.eu.org/tags/ch_cpuinfo/</link>
       <pubDate>Thu, 13 Jul 2023 13:14:48 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/synology/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>arpl</title>
-      <link>https://www.kingtam.tk/tags/arpl/</link>
-      <pubDate>Thu, 13 Jul 2023 10:09:14 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/arpl/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>kvm</title>
-      <link>https://www.kingtam.tk/tags/kvm/</link>
-      <pubDate>Thu, 13 Jul 2023 10:09:14 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/kvm/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/ch_cpuinfo/</guid>
       <description></description>
     </item>
     
     <item>
       <title>AOS</title>
-      <link>https://www.kingtam.tk/tags/aos/</link>
+      <link>https://blog.kingsir.eu.org/tags/aos/</link>
       <pubDate>Tue, 11 Jul 2023 14:42:29 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/aos/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/aos/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>cluster</title>
-      <link>https://www.kingtam.tk/tags/cluster/</link>
+      <title>Cluster</title>
+      <link>https://blog.kingsir.eu.org/tags/cluster/</link>
       <pubDate>Tue, 11 Jul 2023 14:42:29 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/cluster/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/cluster/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Nutanix</title>
-      <link>https://www.kingtam.tk/tags/nutanix/</link>
+      <link>https://blog.kingsir.eu.org/tags/nutanix/</link>
       <pubDate>Tue, 11 Jul 2023 14:42:29 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/nutanix/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/nutanix/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>vCenter</title>
-      <link>https://www.kingtam.tk/tags/vcenter/</link>
+      <title>VCenter</title>
+      <link>https://blog.kingsir.eu.org/tags/vcenter/</link>
       <pubDate>Tue, 11 Jul 2023 14:42:29 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/vcenter/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/vcenter/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>VMware</title>
-      <link>https://www.kingtam.tk/tags/vmware/</link>
+      <title>Vmware</title>
+      <link>https://blog.kingsir.eu.org/tags/vmware/</link>
       <pubDate>Tue, 11 Jul 2023 14:42:29 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/vmware/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/vmware/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>aria2</title>
-      <link>https://www.kingtam.tk/tags/aria2/</link>
+      <title>Aria2</title>
+      <link>https://blog.kingsir.eu.org/tags/aria2/</link>
       <pubDate>Wed, 05 Jul 2023 15:57:26 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/aria2/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/aria2/</guid>
       <description></description>
     </item>
     
     <item>
       <title>JSONRPC</title>
-      <link>https://www.kingtam.tk/tags/jsonrpc/</link>
+      <link>https://blog.kingsir.eu.org/tags/jsonrpc/</link>
       <pubDate>Wed, 05 Jul 2023 15:57:26 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/jsonrpc/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/jsonrpc/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>npm (Nginx Proxy Manager)</title>
-      <link>https://www.kingtam.tk/tags/npm-nginx-proxy-manager/</link>
+      <title>Npm (Nginx Proxy Manager)</title>
+      <link>https://blog.kingsir.eu.org/tags/npm-nginx-proxy-manager/</link>
       <pubDate>Wed, 05 Jul 2023 15:57:26 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/npm-nginx-proxy-manager/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/npm-nginx-proxy-manager/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>reverse proxy</title>
-      <link>https://www.kingtam.tk/tags/reverse-proxy/</link>
+      <title>Reverse Proxy</title>
+      <link>https://blog.kingsir.eu.org/tags/reverse-proxy/</link>
       <pubDate>Wed, 05 Jul 2023 15:57:26 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/reverse-proxy/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/reverse-proxy/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>shrink</title>
-      <link>https://www.kingtam.tk/tags/shrink/</link>
+      <title>Shrink</title>
+      <link>https://blog.kingsir.eu.org/tags/shrink/</link>
       <pubDate>Wed, 05 Jul 2023 09:07:57 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/shrink/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/shrink/</guid>
       <description></description>
     </item>
     
     <item>
       <title>OVA</title>
-      <link>https://www.kingtam.tk/tags/ova/</link>
+      <link>https://blog.kingsir.eu.org/tags/ova/</link>
       <pubDate>Tue, 04 Jul 2023 16:15:25 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ova/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/ova/</guid>
       <description></description>
     </item>
     
     <item>
       <title>OVFTOOL</title>
-      <link>https://www.kingtam.tk/tags/ovftool/</link>
+      <link>https://blog.kingsir.eu.org/tags/ovftool/</link>
       <pubDate>Tue, 04 Jul 2023 16:15:25 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ovftool/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/ovftool/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Domain</title>
-      <link>https://www.kingtam.tk/tags/domain/</link>
+      <link>https://blog.kingsir.eu.org/tags/domain/</link>
       <pubDate>Fri, 30 Jun 2023 16:48:46 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/domain/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/domain/</guid>
       <description></description>
     </item>
     
     <item>
       <title>KMS</title>
-      <link>https://www.kingtam.tk/tags/kms/</link>
+      <link>https://blog.kingsir.eu.org/tags/kms/</link>
       <pubDate>Fri, 30 Jun 2023 16:28:41 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/kms/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/kms/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Office</title>
-      <link>https://www.kingtam.tk/tags/office/</link>
+      <link>https://blog.kingsir.eu.org/tags/office/</link>
       <pubDate>Fri, 30 Jun 2023 16:28:41 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/office/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>docker</title>
-      <link>https://www.kingtam.tk/tags/docker/</link>
-      <pubDate>Fri, 30 Jun 2023 16:22:32 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/tags/docker/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/office/</guid>
       <description></description>
     </item>
     
     <item>
       <title>P2V</title>
-      <link>https://www.kingtam.tk/tags/p2v/</link>
+      <link>https://blog.kingsir.eu.org/tags/p2v/</link>
       <pubDate>Fri, 30 Jun 2023 15:34:19 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/p2v/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/p2v/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Veeam</title>
-      <link>https://www.kingtam.tk/tags/veeam/</link>
+      <link>https://blog.kingsir.eu.org/tags/veeam/</link>
       <pubDate>Fri, 30 Jun 2023 15:34:19 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/veeam/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/veeam/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>docker-compose</title>
-      <link>https://www.kingtam.tk/tags/docker-compose/</link>
+      <title>Docker-Compose</title>
+      <link>https://blog.kingsir.eu.org/tags/docker-compose/</link>
       <pubDate>Fri, 30 Jun 2023 14:11:49 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/docker-compose/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/docker-compose/</guid>
       <description></description>
     </item>
     
     <item>
       <title>OpenWRT</title>
-      <link>https://www.kingtam.tk/tags/openwrt/</link>
+      <link>https://blog.kingsir.eu.org/tags/openwrt/</link>
       <pubDate>Fri, 30 Jun 2023 14:11:49 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/openwrt/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/openwrt/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>cisco</title>
-      <link>https://www.kingtam.tk/tags/cisco/</link>
+      <title>Cisco</title>
+      <link>https://blog.kingsir.eu.org/tags/cisco/</link>
       <pubDate>Fri, 30 Jun 2023 08:13:31 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/cisco/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/cisco/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>armbian</title>
-      <link>https://www.kingtam.tk/tags/armbian/</link>
+      <title>Armbian</title>
+      <link>https://blog.kingsir.eu.org/tags/armbian/</link>
       <pubDate>Tue, 27 Jun 2023 17:05:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/armbian/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/armbian/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Panther X2</title>
-      <link>https://www.kingtam.tk/tags/panther-x2/</link>
+      <link>https://blog.kingsir.eu.org/tags/panther-x2/</link>
       <pubDate>Tue, 27 Jun 2023 17:05:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/panther-x2/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/panther-x2/</guid>
       <description></description>
     </item>
     
     <item>
       <title>RK3566</title>
-      <link>https://www.kingtam.tk/tags/rk3566/</link>
+      <link>https://blog.kingsir.eu.org/tags/rk3566/</link>
       <pubDate>Tue, 27 Jun 2023 17:05:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/rk3566/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/rk3566/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Rockchip</title>
-      <link>https://www.kingtam.tk/tags/rockchip/</link>
+      <link>https://blog.kingsir.eu.org/tags/rockchip/</link>
       <pubDate>Tue, 27 Jun 2023 17:05:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/rockchip/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/rockchip/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Entware</title>
-      <link>https://www.kingtam.tk/tags/entware/</link>
+      <link>https://blog.kingsir.eu.org/tags/entware/</link>
       <pubDate>Wed, 21 Jun 2023 09:05:18 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/entware/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/entware/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>opkg</title>
-      <link>https://www.kingtam.tk/tags/opkg/</link>
+      <title>Opkg</title>
+      <link>https://blog.kingsir.eu.org/tags/opkg/</link>
       <pubDate>Wed, 21 Jun 2023 09:05:18 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/opkg/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/opkg/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>sudo</title>
-      <link>https://www.kingtam.tk/tags/sudo/</link>
+      <title>Sudo</title>
+      <link>https://blog.kingsir.eu.org/tags/sudo/</link>
       <pubDate>Wed, 21 Jun 2023 09:05:18 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/sudo/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/sudo/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>firewall</title>
-      <link>https://www.kingtam.tk/tags/firewall/</link>
+      <title>Firewall</title>
+      <link>https://blog.kingsir.eu.org/tags/firewall/</link>
       <pubDate>Sat, 17 Jun 2023 11:01:02 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/firewall/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/firewall/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>nat</title>
-      <link>https://www.kingtam.tk/tags/nat/</link>
+      <title>Nat</title>
+      <link>https://blog.kingsir.eu.org/tags/nat/</link>
       <pubDate>Sat, 17 Jun 2023 11:01:02 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/nat/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/nat/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Port Forwarding</title>
-      <link>https://www.kingtam.tk/tags/port-forwarding/</link>
+      <link>https://blog.kingsir.eu.org/tags/port-forwarding/</link>
       <pubDate>Sat, 17 Jun 2023 11:01:02 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/port-forwarding/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/port-forwarding/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>internet</title>
-      <link>https://www.kingtam.tk/tags/internet/</link>
+      <title>Internet</title>
+      <link>https://blog.kingsir.eu.org/tags/internet/</link>
       <pubDate>Fri, 16 Jun 2023 13:46:58 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/internet/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/internet/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>router</title>
-      <link>https://www.kingtam.tk/tags/router/</link>
+      <title>Router</title>
+      <link>https://blog.kingsir.eu.org/tags/router/</link>
       <pubDate>Fri, 16 Jun 2023 13:46:58 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/router/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/router/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>inter-vlan</title>
-      <link>https://www.kingtam.tk/tags/inter-vlan/</link>
+      <title>Inter-Vlan</title>
+      <link>https://blog.kingsir.eu.org/tags/inter-vlan/</link>
       <pubDate>Fri, 16 Jun 2023 10:41:05 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/inter-vlan/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/inter-vlan/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>switch</title>
-      <link>https://www.kingtam.tk/tags/switch/</link>
+      <title>Switch</title>
+      <link>https://blog.kingsir.eu.org/tags/switch/</link>
       <pubDate>Fri, 16 Jun 2023 10:41:05 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/switch/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/switch/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>vlan</title>
-      <link>https://www.kingtam.tk/tags/vlan/</link>
+      <title>Vlan</title>
+      <link>https://blog.kingsir.eu.org/tags/vlan/</link>
       <pubDate>Fri, 16 Jun 2023 10:41:05 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/vlan/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/vlan/</guid>
       <description></description>
     </item>
     
     <item>
       <title>DHCP Relay Agent</title>
-      <link>https://www.kingtam.tk/tags/dhcp-relay-agent/</link>
+      <link>https://blog.kingsir.eu.org/tags/dhcp-relay-agent/</link>
       <pubDate>Thu, 15 Jun 2023 11:05:07 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/dhcp-relay-agent/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/dhcp-relay-agent/</guid>
       <description></description>
     </item>
     
     <item>
       <title>IP Helper</title>
-      <link>https://www.kingtam.tk/tags/ip-helper/</link>
+      <link>https://blog.kingsir.eu.org/tags/ip-helper/</link>
       <pubDate>Thu, 15 Jun 2023 11:05:07 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ip-helper/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/ip-helper/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>reset</title>
-      <link>https://www.kingtam.tk/tags/reset/</link>
+      <title>Reset</title>
+      <link>https://blog.kingsir.eu.org/tags/reset/</link>
       <pubDate>Thu, 15 Jun 2023 09:08:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/reset/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/reset/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>password recovery</title>
-      <link>https://www.kingtam.tk/tags/password-recovery/</link>
+      <title>Password Recovery</title>
+      <link>https://blog.kingsir.eu.org/tags/password-recovery/</link>
       <pubDate>Thu, 15 Jun 2023 08:48:48 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/password-recovery/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/password-recovery/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>inputrc</title>
-      <link>https://www.kingtam.tk/tags/inputrc/</link>
+      <title>Inputrc</title>
+      <link>https://blog.kingsir.eu.org/tags/inputrc/</link>
       <pubDate>Fri, 09 Jun 2023 15:01:00 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/inputrc/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/inputrc/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>rsync</title>
-      <link>https://www.kingtam.tk/tags/rsync/</link>
+      <title>Rsync</title>
+      <link>https://blog.kingsir.eu.org/tags/rsync/</link>
       <pubDate>Fri, 09 Jun 2023 09:34:28 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/rsync/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/rsync/</guid>
       <description></description>
     </item>
     
     <item>
       <title>OMV</title>
-      <link>https://www.kingtam.tk/tags/omv/</link>
+      <link>https://blog.kingsir.eu.org/tags/omv/</link>
       <pubDate>Thu, 08 Jun 2023 14:37:31 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/omv/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/omv/</guid>
       <description></description>
     </item>
     
     <item>
       <title>OpenMediaVault</title>
-      <link>https://www.kingtam.tk/tags/openmediavault/</link>
+      <link>https://blog.kingsir.eu.org/tags/openmediavault/</link>
       <pubDate>Thu, 08 Jun 2023 14:37:31 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/openmediavault/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/openmediavault/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>openssl</title>
-      <link>https://www.kingtam.tk/tags/openssl/</link>
+      <title>Openssl</title>
+      <link>https://blog.kingsir.eu.org/tags/openssl/</link>
       <pubDate>Thu, 08 Jun 2023 14:37:31 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/openssl/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/openssl/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>esxcli</title>
-      <link>https://www.kingtam.tk/tags/esxcli/</link>
+      <title>Esxcli</title>
+      <link>https://blog.kingsir.eu.org/tags/esxcli/</link>
       <pubDate>Sat, 03 Jun 2023 14:38:12 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/esxcli/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/esxcli/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>dns</title>
-      <link>https://www.kingtam.tk/tags/dns/</link>
+      <title>Dns</title>
+      <link>https://blog.kingsir.eu.org/tags/dns/</link>
       <pubDate>Fri, 02 Jun 2023 16:34:07 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/dns/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/dns/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>bridge</title>
-      <link>https://www.kingtam.tk/tags/bridge/</link>
+      <title>Bridge</title>
+      <link>https://blog.kingsir.eu.org/tags/bridge/</link>
       <pubDate>Fri, 02 Jun 2023 12:16:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/bridge/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/bridge/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>interface</title>
-      <link>https://www.kingtam.tk/tags/interface/</link>
+      <title>Interface</title>
+      <link>https://blog.kingsir.eu.org/tags/interface/</link>
       <pubDate>Fri, 02 Jun 2023 12:16:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/interface/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/interface/</guid>
       <description></description>
     </item>
     
     <item>
       <title>IP</title>
-      <link>https://www.kingtam.tk/tags/ip/</link>
+      <link>https://blog.kingsir.eu.org/tags/ip/</link>
       <pubDate>Fri, 02 Jun 2023 12:16:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ip/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/ip/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>static</title>
-      <link>https://www.kingtam.tk/tags/static/</link>
+      <title>Static</title>
+      <link>https://blog.kingsir.eu.org/tags/static/</link>
       <pubDate>Fri, 02 Jun 2023 12:16:06 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/static/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/static/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>ethool</title>
-      <link>https://www.kingtam.tk/tags/ethool/</link>
+      <title>Ethool</title>
+      <link>https://blog.kingsir.eu.org/tags/ethool/</link>
       <pubDate>Tue, 30 May 2023 13:04:14 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ethool/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/ethool/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>frp</title>
-      <link>https://www.kingtam.tk/tags/frp/</link>
+      <title>Frp</title>
+      <link>https://blog.kingsir.eu.org/tags/frp/</link>
       <pubDate>Tue, 30 May 2023 10:06:48 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/frp/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/frp/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>frpc</title>
-      <link>https://www.kingtam.tk/tags/frpc/</link>
+      <title>Frpc</title>
+      <link>https://blog.kingsir.eu.org/tags/frpc/</link>
       <pubDate>Tue, 30 May 2023 10:06:48 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/frpc/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/frpc/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>winsw</title>
-      <link>https://www.kingtam.tk/tags/winsw/</link>
+      <title>Winsw</title>
+      <link>https://blog.kingsir.eu.org/tags/winsw/</link>
       <pubDate>Tue, 30 May 2023 10:06:48 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/winsw/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/winsw/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>cups</title>
-      <link>https://www.kingtam.tk/tags/cups/</link>
+      <title>Cups</title>
+      <link>https://blog.kingsir.eu.org/tags/cups/</link>
       <pubDate>Mon, 29 May 2023 14:55:24 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/cups/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/cups/</guid>
       <description></description>
     </item>
     
     <item>
       <title>CT</title>
-      <link>https://www.kingtam.tk/tags/ct/</link>
+      <link>https://blog.kingsir.eu.org/tags/ct/</link>
       <pubDate>Mon, 29 May 2023 13:08:23 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/ct/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/ct/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>alpine</title>
-      <link>https://www.kingtam.tk/tags/alpine/</link>
+      <title>Alpine</title>
+      <link>https://blog.kingsir.eu.org/tags/alpine/</link>
       <pubDate>Fri, 26 May 2023 12:08:55 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/alpine/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/alpine/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>smartdns</title>
-      <link>https://www.kingtam.tk/tags/smartdns/</link>
+      <title>Smartdns</title>
+      <link>https://blog.kingsir.eu.org/tags/smartdns/</link>
       <pubDate>Fri, 26 May 2023 12:08:55 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/smartdns/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/smartdns/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>dhcp</title>
-      <link>https://www.kingtam.tk/tags/dhcp/</link>
+      <title>Dhcp</title>
+      <link>https://blog.kingsir.eu.org/tags/dhcp/</link>
       <pubDate>Fri, 26 May 2023 11:14:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/dhcp/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/dhcp/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>dnsmasq</title>
-      <link>https://www.kingtam.tk/tags/dnsmasq/</link>
+      <title>Dnsmasq</title>
+      <link>https://blog.kingsir.eu.org/tags/dnsmasq/</link>
       <pubDate>Fri, 26 May 2023 11:14:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/dnsmasq/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/dnsmasq/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>bash</title>
-      <link>https://www.kingtam.tk/tags/bash/</link>
+      <title>Bash</title>
+      <link>https://blog.kingsir.eu.org/tags/bash/</link>
       <pubDate>Wed, 24 May 2023 11:03:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/bash/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/bash/</guid>
       <description></description>
     </item>
     
     <item>
       <title>MOTD</title>
-      <link>https://www.kingtam.tk/tags/motd/</link>
+      <link>https://blog.kingsir.eu.org/tags/motd/</link>
       <pubDate>Wed, 24 May 2023 11:03:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/motd/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/motd/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>neovim</title>
-      <link>https://www.kingtam.tk/tags/neovim/</link>
+      <title>Neovim</title>
+      <link>https://blog.kingsir.eu.org/tags/neovim/</link>
       <pubDate>Wed, 24 May 2023 11:03:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/neovim/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/neovim/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>useradd</title>
-      <link>https://www.kingtam.tk/tags/useradd/</link>
+      <title>Useradd</title>
+      <link>https://blog.kingsir.eu.org/tags/useradd/</link>
       <pubDate>Wed, 24 May 2023 11:03:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/useradd/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/useradd/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>apk</title>
-      <link>https://www.kingtam.tk/tags/apk/</link>
+      <title>Apk</title>
+      <link>https://blog.kingsir.eu.org/tags/apk/</link>
       <pubDate>Wed, 24 May 2023 09:12:41 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/apk/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/apk/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Installation</title>
-      <link>https://www.kingtam.tk/tags/installation/</link>
+      <link>https://blog.kingsir.eu.org/tags/installation/</link>
       <pubDate>Wed, 24 May 2023 09:03:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/tags/installation/</guid>
+      <guid>https://blog.kingsir.eu.org/tags/installation/</guid>
       <description></description>
     </item>
     

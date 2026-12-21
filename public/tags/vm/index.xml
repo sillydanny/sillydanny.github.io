@@ -2,26 +2,26 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>VM on King&#39;s Blog</title>
-    <link>https://www.kingtam.tk/tags/vm/</link>
+    <link>https://blog.kingsir.eu.org/tags/vm/</link>
     <description>Recent content in VM on King&#39;s Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 19 Mar 2025 01:19:15 +0800</lastBuildDate><atom:link href="https://www.kingtam.tk/tags/vm/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 19 Mar 2025 11:19:15 +0800</lastBuildDate><atom:link href="https://blog.kingsir.eu.org/tags/vm/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Console</title>
-      <link>https://www.kingtam.tk/posts/console/</link>
-      <pubDate>Wed, 19 Mar 2025 01:19:15 +0800</pubDate>
+      <link>https://blog.kingsir.eu.org/posts/console/</link>
+      <pubDate>Wed, 19 Mar 2025 11:19:15 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/posts/console/</guid>
+      <guid>https://blog.kingsir.eu.org/posts/console/</guid>
       <description>Access the VM console on Proxmox Virtual Environment (PVE)</description>
     </item>
     
     <item>
       <title>Use the Veeam Backup &amp; Replication to P2V</title>
-      <link>https://www.kingtam.tk/posts/veeam-p2v/</link>
+      <link>https://blog.kingsir.eu.org/posts/veeam-p2v/</link>
       <pubDate>Fri, 30 Jun 2023 15:34:19 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/posts/veeam-p2v/</guid>
+      <guid>https://blog.kingsir.eu.org/posts/veeam-p2v/</guid>
       <description>Use the Veeam Backup &amp;amp; Replication to P2V</description>
     </item>
     

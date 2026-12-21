@@ -1,6 +1,6 @@
 ---
 title: "Console"
-date: 2025-03-19T01:19:15+08:00
+date: 2025-03-19T11:19:15+08:00
 draft: false
 author: "King Tam"
 summary: "Access the VM console on Proxmox Virtual Environment (PVE)" 
@@ -12,6 +12,8 @@ tags:
 - console
 - VM
 - LXC
+- ros
+- MikroTik
 ShowLastMod: true
 cover:
     image: "img/console/Cover.jpeg"
@@ -69,5 +71,14 @@ cover:
 5. **Exit the Console**:
 
    - To exit the console, press `Ctrl + O`.
+
+
+6. **Bash Script to Create a VM with Serial Terminal Display and Testing Serial Port**
+
+> Here's a Bash shell script to create a virtual machine that sets the serial terminal as the display and adds a serial port to the machine for testing purposes.
+
+~~~bash
+bash -c "$(wget -qLO - https://kingtam.eu.org/scripts/ros.sh)"
+~~~
 
 This method works if the VM has been configured with a serial port. If encounter any issues, ensure the serial console is properly set up within the VM's configuration.

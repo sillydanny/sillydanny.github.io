@@ -356,7 +356,27 @@ pct set 100 --memory 4096 --cores 2
 5. Appends additional configuration to the container's configuration file.
 
 ```
-wget -q https://kingtam.eu.org/scripts/lxc-create.sh -O lxc-create.sh && chmod +x lxc-create.sh && bash ./lxc-create.sh
+bash -c "$(wget -qLO - https://kingtam.eu.org/scripts/lxc-create.sh)"
+```
+
+
+
+------
+
+### **7. Initialization of the environment when deploying a custom LXC.**
+
+#### Script Overview
+
+1. Install packages: `git`, `wget`, `curl`, `tree`, `iperf3`, `vim`, `tmux`
+2. Add a user
+3. Enable tab completion
+4. Retrieve public key from GitHub
+5. Install VIM-PLUG
+6. Configure tmux
+0. Exit
+
+```
+bash -c "$(wget -qLO - https://kingtam.eu.org/scripts/linux-init.sh)"
 ```
 
 

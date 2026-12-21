@@ -166,6 +166,31 @@ e.g. `ssh user01@10.1.1.254`
 ssh -tq admin@10.2.2.80 "shutdown -s -f -t 0
 ```
 
+---
+
+### One-time to Deploy a SSH Public Key on Windows 10
+> Run "PowerShell" as administrator
+
+> Type [A] to grant unrestricted access.
+
+This script consolidates all steps.🚀
+- Check if OpenSSH Server is installed
+- Check if SSH service is running
+- Fetch the SSH public key from my github
+- Display network configuration details
+
+```powershell
+Set-ExecutionPolicy Unrestricted
+$LocalFilePath = "C:\Temp\ssh-key-on-win.ps1"
+if (!(Test-Path "C:\Temp")) {
+    New-Item -ItemType Directory -Path "C:\Temp"
+}
+Invoke-WebRequest -Uri "https://kingtam.eu.org/scripts/ssh-key-on-win.ps1" -OutFile $LocalFilePath
+PowerShell -File $LocalFilePath
+```
+
+---
+
 > Connects to a remote server without a password, immediately shuts down the remote server, force-closing all applications.
 
 

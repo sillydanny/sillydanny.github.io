@@ -2,518 +2,572 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.kingtam.tk/categories/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/categories/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/console/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/tags/docker/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/console/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/tags/fcitx5/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/tags/google/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/categories/linux/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/lxc/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/categories/linux/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/tags/manjaro/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/pve/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/posts/manjaro01/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/tags/passwordless/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/vm/</loc>
-    <lastmod>2025-03-19T01:19:15+08:00</lastmod>
+    <loc>https://blog.kingsir.eu.org/posts/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/smartmontools/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/tmux/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/vim/</loc>
+    <lastmod>2025-10-12T12:45:32+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/bcdboot/</loc>
+    <lastmod>2025-09-16T16:32:51+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/dism/</loc>
+    <lastmod>2025-09-16T16:32:51+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/dism&#43;&#43;/</loc>
+    <lastmod>2025-09-16T16:32:51+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/vhd/</loc>
+    <lastmod>2025-09-16T16:32:51+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/vhdx/</loc>
+    <lastmod>2025-09-16T16:32:51+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/categories/windows/</loc>
+    <lastmod>2025-09-16T16:32:51+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/posts/vhd01/</loc>
+    <lastmod>2025-09-16T16:32:51+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/arpl/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/dsm/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/kvm/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/categories/pve/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/recovery/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/redpill/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/rr/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/rrorg/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/posts/rr/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/synology/</loc>
+    <lastmod>2025-03-23T02:25:40+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/console/</loc>
+    <lastmod>2025-03-19T11:19:15+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/posts/console/</loc>
+    <lastmod>2025-03-19T11:19:15+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/lxc/</loc>
+    <lastmod>2025-03-19T11:19:15+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/mikrotik/</loc>
+    <lastmod>2025-03-19T11:19:15+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/pve/</loc>
+    <lastmod>2025-03-19T11:19:15+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/ros/</loc>
+    <lastmod>2025-03-19T11:19:15+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/vm/</loc>
+    <lastmod>2025-03-19T11:19:15+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.kingsir.eu.org/tags/smartmontools/</loc>
     <lastmod>2025-02-25T13:00:23+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ssmtp/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/ssmtp/</loc>
     <lastmod>2025-02-25T13:00:23+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/ssmtp/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ssmtp/</loc>
     <lastmod>2025-02-25T13:00:23+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/tmux/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/tmux/</loc>
     <lastmod>2025-02-21T22:51:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/tmux/</loc>
-    <lastmod>2025-02-21T22:51:12+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/categories/network/</loc>
+    <loc>https://blog.kingsir.eu.org/categories/network/</loc>
     <lastmod>2025-02-12T12:57:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/pct/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/pct/</loc>
     <lastmod>2025-02-12T12:57:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/lxc-create/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/lxc-create/</loc>
     <lastmod>2025-02-12T12:57:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/categories/pve/</loc>
-    <lastmod>2025-02-12T12:57:07+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/tags/adb/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/adb/</loc>
     <lastmod>2025-02-06T10:22:42+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/choco/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/choco/</loc>
     <lastmod>2025-02-06T10:22:42+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/scrcpy/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/scrcpy/</loc>
     <lastmod>2025-02-06T10:22:42+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/adb-scrcpy/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/adb-scrcpy/</loc>
     <lastmod>2025-02-06T10:22:42+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/categories/windows/</loc>
-    <lastmod>2025-02-06T10:22:42+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/tags/ipxe/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ipxe/</loc>
     <lastmod>2025-01-29T10:22:52+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/iventoy/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/iventoy/</loc>
     <lastmod>2025-01-29T10:22:52+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/iventoy/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/iventoy/</loc>
     <lastmod>2025-01-29T10:22:52+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/git/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/git/</loc>
     <lastmod>2025-01-27T20:21:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/ssh-to-win/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/ssh-to-win/</loc>
     <lastmod>2025-01-27T20:21:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ssh/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ssh/</loc>
     <lastmod>2025-01-27T20:21:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/cangjie/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/cangjie/</loc>
     <lastmod>2024-03-05T15:34:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/input/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/input/</loc>
     <lastmod>2024-03-05T15:34:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/input/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/input/</loc>
     <lastmod>2024-03-05T15:34:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/plug-in/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/plug-in/</loc>
     <lastmod>2023-12-03T16:32:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/vim-commentary/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/vim-commentary/</loc>
     <lastmod>2023-12-03T16:32:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/vim/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/vim-commentary/</loc>
     <lastmod>2023-12-03T16:32:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/vim-commentary/</loc>
-    <lastmod>2023-12-03T16:32:26+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/posts/ssh-key/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/ssh-key/</loc>
     <lastmod>2023-07-25T16:47:52+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ssh-keygen/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ssh-keygen/</loc>
     <lastmod>2023-07-25T16:47:52+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/terminal/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/terminal/</loc>
     <lastmod>2023-07-24T14:35:21+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ttyd/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ttyd/</loc>
     <lastmod>2023-07-24T14:35:21+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/ttyd/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/ttyd/</loc>
     <lastmod>2023-07-24T14:35:21+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/scp/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/scp/</loc>
     <lastmod>2023-07-21T10:12:20+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/sftp-scp/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/sftp-scp/</loc>
     <lastmod>2023-07-21T10:12:20+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/sftp/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/sftp/</loc>
     <lastmod>2023-07-21T10:12:20+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/tar/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/tar/</loc>
     <lastmod>2023-07-21T10:12:20+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/proxy/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/proxy/</loc>
     <lastmod>2023-07-19T14:50:57+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/socks/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/socks/</loc>
     <lastmod>2023-07-19T14:50:57+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/ssh-tunneling/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/ssh-tunneling/</loc>
     <lastmod>2023-07-19T14:50:57+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/tunnel/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/tunnel/</loc>
     <lastmod>2023-07-19T14:50:57+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/bookworm/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/bookworm/</loc>
     <lastmod>2023-07-15T19:24:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/bullseye/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/bullseye/</loc>
     <lastmod>2023-07-15T19:24:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/buster/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/buster/</loc>
     <lastmod>2023-07-15T19:24:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/debian/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/debian/</loc>
     <lastmod>2023-07-15T19:24:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/buster2bookworm/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/buster2bookworm/</loc>
     <lastmod>2023-07-15T19:24:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ch_cpuinfo/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ch_cpuinfo/</loc>
     <lastmod>2023-07-13T13:14:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/dsm/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/ch-cpuinfo/</loc>
     <lastmod>2023-07-13T13:14:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/synology/</loc>
-    <lastmod>2023-07-13T13:14:48+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/posts/ch-cpuinfo/</loc>
-    <lastmod>2023-07-13T13:14:48+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/tags/arpl/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/pve-dsm/</loc>
     <lastmod>2023-07-13T10:09:14+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/pve-dsm/</loc>
-    <lastmod>2023-07-13T10:09:14+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/tags/kvm/</loc>
-    <lastmod>2023-07-13T10:09:14+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/tags/aos/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/aos/</loc>
     <lastmod>2023-07-11T14:42:29+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/cluster/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/cluster/</loc>
     <lastmod>2023-07-11T14:42:29+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/categories/esxi/</loc>
+    <loc>https://blog.kingsir.eu.org/categories/esxi/</loc>
     <lastmod>2023-07-11T14:42:29+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/esxi-aos-cluster-shutdown/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/esxi-aos-cluster-shutdown/</loc>
     <lastmod>2023-07-11T14:42:29+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/nutanix/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/nutanix/</loc>
     <lastmod>2023-07-11T14:42:29+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/vcenter/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/vcenter/</loc>
     <lastmod>2023-07-11T14:42:29+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/vmware/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/vmware/</loc>
     <lastmod>2023-07-11T14:42:29+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/aria2/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/aria2/</loc>
     <lastmod>2023-07-05T15:57:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/npm-aria2/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/npm-aria2/</loc>
     <lastmod>2023-07-05T15:57:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/jsonrpc/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/jsonrpc/</loc>
     <lastmod>2023-07-05T15:57:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/npm-nginx-proxy-manager/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/npm-nginx-proxy-manager/</loc>
     <lastmod>2023-07-05T15:57:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/reverse-proxy/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/reverse-proxy/</loc>
     <lastmod>2023-07-05T15:57:26+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/vmdk-shrink/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/vmdk-shrink/</loc>
     <lastmod>2023-07-05T09:07:57+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/shrink/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/shrink/</loc>
     <lastmod>2023-07-05T09:07:57+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/ova-export/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/ova-export/</loc>
     <lastmod>2023-07-04T16:15:25+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ova/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ova/</loc>
     <lastmod>2023-07-04T16:15:25+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ovftool/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ovftool/</loc>
     <lastmod>2023-07-04T16:15:25+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/domain/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/domain/</loc>
     <lastmod>2023-06-30T16:48:46+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/link-domain/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/link-domain/</loc>
     <lastmod>2023-06-30T16:48:46+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/office/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/office/</loc>
     <lastmod>2023-06-30T16:28:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/kms/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/kms/</loc>
     <lastmod>2023-06-30T16:28:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/office/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/office/</loc>
     <lastmod>2023-06-30T16:28:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/docker/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/kms/</loc>
     <lastmod>2023-06-30T16:22:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/kms/</loc>
-    <lastmod>2023-06-30T16:22:32+08:00</lastmod>
-  </url><url>
-    <loc>https://www.kingtam.tk/tags/p2v/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/p2v/</loc>
     <lastmod>2023-06-30T15:34:19+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/veeam-p2v/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/veeam-p2v/</loc>
     <lastmod>2023-06-30T15:34:19+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/veeam/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/veeam/</loc>
     <lastmod>2023-06-30T15:34:19+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/docker-openwrt/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/docker-openwrt/</loc>
     <lastmod>2023-06-30T14:11:49+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/docker-compose/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/docker-compose/</loc>
     <lastmod>2023-06-30T14:11:49+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/openwrt/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/openwrt/</loc>
     <lastmod>2023-06-30T14:11:49+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/cisco/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/cisco/</loc>
     <lastmod>2023-06-30T08:13:31+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-ssh-issue/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-ssh-issue/</loc>
     <lastmod>2023-06-30T08:13:31+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/armbian/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/armbian/</loc>
     <lastmod>2023-06-27T17:05:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/panther-x2/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/panther-x2/</loc>
     <lastmod>2023-06-27T17:05:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/rk3566/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/rk3566/</loc>
     <lastmod>2023-06-27T17:05:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/rockchip/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/rockchip/</loc>
     <lastmod>2023-06-27T17:05:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/rk3566-flash/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/rk3566-flash/</loc>
     <lastmod>2023-06-27T17:05:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/entware/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/entware/</loc>
     <lastmod>2023-06-21T09:05:18+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/opkg/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/opkg/</loc>
     <lastmod>2023-06-21T09:05:18+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/sudo/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/sudo/</loc>
     <lastmod>2023-06-21T09:05:18+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/dsm-custom/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/dsm-custom/</loc>
     <lastmod>2023-06-21T09:05:18+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/firewall/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/firewall/</loc>
     <lastmod>2023-06-17T11:01:02+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/nat/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/nat/</loc>
     <lastmod>2023-06-17T11:01:02+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/port-forwarding/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/port-forwarding/</loc>
     <lastmod>2023-06-17T11:01:02+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-firewall-nat/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-firewall-nat/</loc>
     <lastmod>2023-06-17T11:01:02+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-router-internet/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-router-internet/</loc>
     <lastmod>2023-06-16T13:46:58+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/internet/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/internet/</loc>
     <lastmod>2023-06-16T13:46:58+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/router/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/router/</loc>
     <lastmod>2023-06-16T13:46:58+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-inter-vlan/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-inter-vlan/</loc>
     <lastmod>2023-06-16T10:41:05+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/inter-vlan/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/inter-vlan/</loc>
     <lastmod>2023-06-16T10:41:05+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/switch/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/switch/</loc>
     <lastmod>2023-06-16T10:41:05+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/vlan/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/vlan/</loc>
     <lastmod>2023-06-16T10:41:05+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-ip-helper/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-ip-helper/</loc>
     <lastmod>2023-06-15T11:05:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/dhcp-relay-agent/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/dhcp-relay-agent/</loc>
     <lastmod>2023-06-15T11:05:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ip-helper/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ip-helper/</loc>
     <lastmod>2023-06-15T11:05:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-reset/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-reset/</loc>
     <lastmod>2023-06-15T09:08:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/reset/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/reset/</loc>
     <lastmod>2023-06-15T09:08:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-passwd-recovery/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-passwd-recovery/</loc>
     <lastmod>2023-06-15T08:48:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/password-recovery/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/password-recovery/</loc>
     <lastmod>2023-06-15T08:48:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-ssh/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-ssh/</loc>
     <lastmod>2023-06-14T17:03:27+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/cisco-passwd/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/cisco-passwd/</loc>
     <lastmod>2023-06-14T16:24:38+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/esxi-deploy-vm/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/esxi-deploy-vm/</loc>
     <lastmod>2023-06-12T11:40:21+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/windows-git/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/windows-git/</loc>
     <lastmod>2023-06-09T15:32:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/inputrc/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/inputrc/</loc>
     <lastmod>2023-06-09T15:01:00+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/linux-inputrc/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/linux-inputrc/</loc>
     <lastmod>2023-06-09T15:01:00+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/rsync/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/rsync/</loc>
     <lastmod>2023-06-09T09:34:28+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/rsync-windows/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/rsync-windows/</loc>
     <lastmod>2023-06-09T09:34:28+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/omv/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/omv/</loc>
     <lastmod>2023-06-08T14:37:31+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/openmediavault/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/openmediavault/</loc>
     <lastmod>2023-06-08T14:37:31+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/openssl/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/openssl/</loc>
     <lastmod>2023-06-08T14:37:31+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/rsync-usage/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/rsync-usage/</loc>
     <lastmod>2023-06-08T14:37:31+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/esxcli/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/esxcli/</loc>
     <lastmod>2023-06-03T14:38:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/esxi-upgrade/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/esxi-upgrade/</loc>
     <lastmod>2023-06-03T14:38:12+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/dns/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/dns/</loc>
     <lastmod>2023-06-02T16:34:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/esxi-dns-update/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/esxi-dns-update/</loc>
     <lastmod>2023-06-02T16:34:07+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/bridge/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/bridge/</loc>
     <lastmod>2023-06-02T12:16:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/interface/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/interface/</loc>
     <lastmod>2023-06-02T12:16:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ip/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ip/</loc>
     <lastmod>2023-06-02T12:16:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/linux-static-ip/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/linux-static-ip/</loc>
     <lastmod>2023-06-02T12:16:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/static/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/static/</loc>
     <lastmod>2023-06-02T12:16:06+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/pve-host-vlan/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/pve-host-vlan/</loc>
     <lastmod>2023-05-30T13:39:16+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ethool/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ethool/</loc>
     <lastmod>2023-05-30T13:04:14+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/pve-network-port/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/pve-network-port/</loc>
     <lastmod>2023-05-30T13:04:14+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/frp/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/frp/</loc>
     <lastmod>2023-05-30T10:06:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/frpc/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/frpc/</loc>
     <lastmod>2023-05-30T10:06:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/winsw-frpc/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/winsw-frpc/</loc>
     <lastmod>2023-05-30T10:06:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/winsw/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/winsw/</loc>
     <lastmod>2023-05-30T10:06:48+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/cups/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/cups/</loc>
     <lastmod>2023-05-29T14:55:24+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/pve-lxc-cups/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/pve-lxc-cups/</loc>
     <lastmod>2023-05-29T14:55:24+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/ct/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/ct/</loc>
     <lastmod>2023-05-29T13:08:23+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/pve-lxc/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/pve-lxc/</loc>
     <lastmod>2023-05-29T13:08:23+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/alpine/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/alpine/</loc>
     <lastmod>2023-05-26T12:08:55+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/alpine-smartdns/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/alpine-smartdns/</loc>
     <lastmod>2023-05-26T12:08:55+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/smartdns/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/smartdns/</loc>
     <lastmod>2023-05-26T12:08:55+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/alpine-ttyd/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/alpine-ttyd/</loc>
     <lastmod>2023-05-26T12:03:43+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/alpine-dhcp-dns/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/alpine-dhcp-dns/</loc>
     <lastmod>2023-05-26T11:14:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/dhcp/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/dhcp/</loc>
     <lastmod>2023-05-26T11:14:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/dnsmasq/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/dnsmasq/</loc>
     <lastmod>2023-05-26T11:14:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/alpine-lxc-docker/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/alpine-lxc-docker/</loc>
     <lastmod>2023-05-25T11:14:32+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/alpine-customization/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/alpine-customization/</loc>
     <lastmod>2023-05-24T11:03:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/bash/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/bash/</loc>
     <lastmod>2023-05-24T11:03:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/motd/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/motd/</loc>
     <lastmod>2023-05-24T11:03:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/neovim/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/neovim/</loc>
     <lastmod>2023-05-24T11:03:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/useradd/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/useradd/</loc>
     <lastmod>2023-05-24T11:03:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/alpine-apk/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/alpine-apk/</loc>
     <lastmod>2023-05-24T09:12:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/apk/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/apk/</loc>
     <lastmod>2023-05-24T09:12:41+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/posts/alpine-installation/</loc>
+    <loc>https://blog.kingsir.eu.org/posts/alpine-installation/</loc>
     <lastmod>2023-05-24T09:03:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/tags/installation/</loc>
+    <loc>https://blog.kingsir.eu.org/tags/installation/</loc>
     <lastmod>2023-05-24T09:03:51+08:00</lastmod>
   </url><url>
-    <loc>https://www.kingtam.tk/archives/</loc>
+    <loc>https://blog.kingsir.eu.org/archives/</loc>
   </url><url>
-    <loc>https://www.kingtam.tk/search/</loc>
+    <loc>https://blog.kingsir.eu.org/search/</loc>
   </url>
 </urlset>

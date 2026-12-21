@@ -295,8 +295,7 @@ See the [Windows lifecycle fact sheet](https://support.microsoft.com/help/13853/
 | Windows Vista Enterprise   | VKK3X-68KWM-X2YGT-QR4M6-4BWMV |
 | Windows Vista Enterprise N | VTC42-BM838-43QHV-84HX6-XJXKV |
 
-Key
-https://learn.microsoft.com/zh-cn/windows-server/get-started/kms-client-activation-keys
+<mark>[license key for Microsoft Windows](https://learn.microsoft.com/en-us/windows-server/get-started/kms-client-activation-keys?tabs=windows1110ltsc%2Cwindows81%2Cserver2025%2Cversion1803)</mark>
 
 
 ---
@@ -334,9 +333,7 @@ cscript ospp.vbs /act
 ~~~
 
 
-Key of Office keys
-https://docs.microsoft.com/en-us/DeployOffice/vlactivation/gvlks
-Help
+<mark>[License key for Microsoft Office](https://docs.microsoft.com/en-us/DeployOffice/vlactivation/gvlks)</mark>
 
 ---
 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Redpill on King&#39;s Blog</title>
+    <link>https://blog.kingsir.eu.org/tags/redpill/</link>
+    <description>Recent content in Redpill on King&#39;s Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 23 Mar 2025 02:25:40 +0800</lastBuildDate><atom:link href="https://blog.kingsir.eu.org/tags/redpill/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>RROrg/rr: Redpill Recovery (arpl-i18n)</title>
+      <link>https://blog.kingsir.eu.org/posts/rr/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/posts/rr/</guid>
+      <description>Introduction Thanks to RROrg for providing the RR: Redpill’s Preinstallation and Recovery Environment, which offers a straightforward way to install Synology DSM OS on any x86/x64 architecture machine.
+One-Click to Deploy a DSM VM and Disk Mapping This script consolidates all functionalities and makes it interactive.🚀
+Creating the virtual machine in PVE
+Handling dynamic disk imports
+Adding options such as local-lvm
+1 bash -c &amp;#34;$(wget -qLO - https://kingtam.eu.org/scripts/rr-dsm.sh)&amp;#34; Customization (OPTION) Configures the VM to use UEFI firmware and sets the machine type to Q35, which provides better PCIe support.</description>
+    </item>
+    
+  </channel>
+</rss>

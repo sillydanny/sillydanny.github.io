@@ -2,53 +2,53 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Categories on King&#39;s Blog</title>
-    <link>https://www.kingtam.tk/categories/</link>
+    <link>https://blog.kingsir.eu.org/categories/</link>
     <description>Recent content in Categories on King&#39;s Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 19 Mar 2025 01:19:15 +0800</lastBuildDate><atom:link href="https://www.kingtam.tk/categories/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 12 Oct 2025 12:45:32 +0800</lastBuildDate><atom:link href="https://blog.kingsir.eu.org/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Linux</title>
-      <link>https://www.kingtam.tk/categories/linux/</link>
-      <pubDate>Wed, 19 Mar 2025 01:19:15 +0800</pubDate>
+      <link>https://blog.kingsir.eu.org/categories/linux/</link>
+      <pubDate>Sun, 12 Oct 2025 12:45:32 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/categories/linux/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Network</title>
-      <link>https://www.kingtam.tk/categories/network/</link>
-      <pubDate>Wed, 12 Feb 2025 12:57:07 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/categories/network/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>PVE</title>
-      <link>https://www.kingtam.tk/categories/pve/</link>
-      <pubDate>Wed, 12 Feb 2025 12:57:07 +0800</pubDate>
-      
-      <guid>https://www.kingtam.tk/categories/pve/</guid>
+      <guid>https://blog.kingsir.eu.org/categories/linux/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Windows</title>
-      <link>https://www.kingtam.tk/categories/windows/</link>
-      <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
+      <link>https://blog.kingsir.eu.org/categories/windows/</link>
+      <pubDate>Tue, 16 Sep 2025 16:32:51 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/categories/windows/</guid>
+      <guid>https://blog.kingsir.eu.org/categories/windows/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>PVE</title>
+      <link>https://blog.kingsir.eu.org/categories/pve/</link>
+      <pubDate>Sun, 23 Mar 2025 02:25:40 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/categories/pve/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Network</title>
+      <link>https://blog.kingsir.eu.org/categories/network/</link>
+      <pubDate>Wed, 12 Feb 2025 12:57:07 +0800</pubDate>
+      
+      <guid>https://blog.kingsir.eu.org/categories/network/</guid>
       <description></description>
     </item>
     
     <item>
       <title>ESXi</title>
-      <link>https://www.kingtam.tk/categories/esxi/</link>
+      <link>https://blog.kingsir.eu.org/categories/esxi/</link>
       <pubDate>Tue, 11 Jul 2023 14:42:29 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/categories/esxi/</guid>
+      <guid>https://blog.kingsir.eu.org/categories/esxi/</guid>
       <description></description>
     </item>
     

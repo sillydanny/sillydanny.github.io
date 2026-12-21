@@ -41,16 +41,15 @@ cover:
 > Log in to Synology DSM using `ssh` with an account that has `sudo` permissions.
 
 ~~~bash
-sudo tee /etc/sudoers.d/$(USER) <<<  '$(USER) ALL=(ALL) NOPASSWD: ALL'
+current_user=$(whoami)
+echo "$current_user ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/"$current_user"
+sudo chmod 440 /etc/sudoers.d/"$current_user"
 ~~~
 
-> $(USER) is the current username, which is up to you.
+> $current_user is the current username, which is up to you.
 
-3. Update the permission to read-only.
+> and Update the permission to read-only.
 
-~~~bash
-sudo chmod 400 /etc/sudoers.d/$(USER)
-~~~
 
 ---
 

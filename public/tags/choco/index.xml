@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>choco on King&#39;s Blog</title>
-    <link>https://www.kingtam.tk/tags/choco/</link>
-    <description>Recent content in choco on King&#39;s Blog</description>
+    <title>Choco on King&#39;s Blog</title>
+    <link>https://blog.kingsir.eu.org/tags/choco/</link>
+    <description>Recent content in Choco on King&#39;s Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 06 Feb 2025 10:22:42 +0800</lastBuildDate><atom:link href="https://www.kingtam.tk/tags/choco/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 06 Feb 2025 10:22:42 +0800</lastBuildDate><atom:link href="https://blog.kingsir.eu.org/tags/choco/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Use ADB to Push Files / Install APKs and Control Android Devices with Scrcpy</title>
-      <link>https://www.kingtam.tk/posts/adb-scrcpy/</link>
+      <link>https://blog.kingsir.eu.org/posts/adb-scrcpy/</link>
       <pubDate>Thu, 06 Feb 2025 10:22:42 +0800</pubDate>
       
-      <guid>https://www.kingtam.tk/posts/adb-scrcpy/</guid>
+      <guid>https://blog.kingsir.eu.org/posts/adb-scrcpy/</guid>
       <description>Android Debug Bridge (ADB) is a versatile command-line tool that allows users to interact with Android devices.
 scrcpy is a powerful tool that allows users to control and mirror Android device&amp;rsquo;s screen on computer.
 Prerequisites: Enable Developer Options on Android device:
