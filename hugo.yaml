@@ -81,9 +81,3 @@ markup:
     lineNos: true
     # noClasses: false
     style: monokai
-
-# 本機開發伺服器
-server:
-  listen:
-    - address: "0.0.0.0"
-      port: 1313
