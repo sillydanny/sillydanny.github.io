@@ -1,5 +1,5 @@
 ---
-title: "Alpine Init"
+title: "Alpine Linux All-in-One Initialization Script"
 date: 2026-12-22T10:28:16+08:00
 draft: false
 author: "King Tam"
